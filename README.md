@@ -1,6 +1,6 @@
 # Claude-Mem Plugin for Orca Marketplace
 
-Declarative Orca v2 plugin (`orca-plugin.json`) contributing the `claude-mem@17.14.1` MCP server to Orca-launched agents (Claude Code, Codex, OpenCode, Copilot, Cursor, etc.).
+Declarative Orca v2 plugin (`orca-plugin.json`) contributing the [Claude-Mem](https://github.com/thedotmack/claude-mem) (`claude-mem@17.14.1`) MCP server to Orca-launched agents (Claude Code, Codex, OpenCode, Copilot, Cursor, etc.).
 
 ## Files
 
